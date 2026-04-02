@@ -1,0 +1,5 @@
+{
+  "name": "Smart Nutrition Label Scanner",
+  "description": "Analyze food labels using AI to understand nutritional value, detect hidden ingredients, and get personalized health recommendations.",
+  "requestFramePermissions": ["camera"]
+}
